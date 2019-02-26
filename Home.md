@@ -1,4 +1,5 @@
 ## Notes
 
-Run tests for rules:
+##### Run tests for rules
+
 `yarn compile:test && yarn test:rules`
